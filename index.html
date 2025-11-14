@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Event Management System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Eventify</div>
+    <nav>
+      <a href="#events">Events</a>
+      <a href="#booking-section">Book Tickets</a>
+      <a href="#my-bookings">My Bookings</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Book Your Next Concert or Event</h1>
+      <p>Discover live shows, stand-up nights, and music festivals — all in one place.</p>
+      <a href="#events" class="btn-primary">Browse Events</a>
+    </div>
+  </section>
+
+  <!-- Event List -->
+  <section id="events" class="section">
+    <h2>Upcoming Events</h2>
+    <div id="events-container" class="events-grid">
+      <!-- Cards will be injected by JavaScript -->
+    </div>
+  </section>
+
+  <!-- Booking Form -->
+  <section id="booking-section" class="section booking-section">
+    <h2>Book Tickets</h2>
+    <form id="booking-form" class="booking-form">
+      <div class="form-group">
+        <label for="eventSelect">Select Event</label>
+        <select id="eventSelect" required>
+          <!-- Options will be injected via JS -->
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="nameInput">Full Name</label>
+        <input type="text" id="nameInput" placeholder="Enter your name" required />
+      </div>
+
+      <div class="form-group">
+        <label for="emailInput">Email Address</label>
+        <input type="email" id="emailInput" placeholder="example@email.com" required />
+      </div>
+
+      <div class="form-group">
+        <label for="ticketsInput">Number of Tickets</label>
+        <input type="number" id="ticketsInput" min="1" max="10" value="1" required />
+      </div>
+
+      <div class="form-group">
+        <label for="seatType">Seat Type</label>
+        <select id="seatType" required>
+          <option value="Regular">Regular</option>
+          <option value="VIP">VIP</option>
+          <option value="VVIP">VVIP</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn-primary">Confirm Booking</button>
+    </form>
+
+    <div id="booking-message" class="booking-message"></div>
+  </section>
+
+  <!-- My Bookings -->
+  <section id="my-bookings" class="section">
+    <h2>My Bookings</h2>
+    <div class="table-wrapper">
+      <table id="bookings-table">
+        <thead>
+          <tr>
+            <th>Booking ID</th>
+            <th>Event</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Tickets</th>
+            <th>Seat Type</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Filled via JS -->
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Simulated Email Confirmation -->
+  <section id="email-preview" class="section">
+    <h2>Email Confirmation Preview</h2>
+    <p class="hint">This simulates the email that would be sent to the user.</p>
+    <div id="email-card" class="email-card">
+      <p>No booking made yet.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Eventify. Demo Event Management System.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
